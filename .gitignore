@@ -3,3 +3,6 @@ dist/
 render/out/
 .vercel
 .env*
+
+.vercel
+.env*
